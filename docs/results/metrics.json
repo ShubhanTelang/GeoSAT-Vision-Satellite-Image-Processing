@@ -1,0 +1,1161 @@
+{
+  "image": {
+    "filename": "coastal_sample.png",
+    "format": "PNG",
+    "geotiff": false,
+    "crs": null,
+    "bounds": null,
+    "original_shape": [
+      462,
+      540,
+      3
+    ],
+    "working_shape": [
+      462,
+      540,
+      3
+    ],
+    "original_dtype": "uint8",
+    "raw_min": 0.0,
+    "raw_max": 255.0,
+    "raw_band_count": 3,
+    "working_scale": 1.0,
+    "channels": 3,
+    "width": 540,
+    "height": 462,
+    "pixel_count": 249480
+  },
+  "percentages": {
+    "Water": 43.67,
+    "Vegetation": 42.61,
+    "Built-up": 2.21,
+    "Bare land": 0.24,
+    "Snow / Cloud": 1.16,
+    "Shadow / Other": 10.11
+  },
+  "pixel_count": 249480,
+  "contrast_std_before": 30.91,
+  "contrast_std_after": 40.63,
+  "edge_share": 4.98,
+  "morphology_changed": 0.639,
+  "plan": {
+    "mission": "water_buffer",
+    "title": "Water-edge protection",
+    "goal": "Find vegetated land close to mapped water for shoreline / drainage-buffer protection checks.",
+    "action": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions.",
+    "eligible_class": "Vegetation",
+    "normalized_weights": [
+      55.0,
+      30.0,
+      15.0
+    ],
+    "requested_count": 5,
+    "eligible_count": 23,
+    "selected_count": 5,
+    "shortlist": [
+      {
+        "id": "R6C7",
+        "row": 5,
+        "col": 6,
+        "bbox": [
+          405,
+          288,
+          472,
+          346
+        ],
+        "center_px": [
+          438.5,
+          317.0
+        ],
+        "pixel_count": 3886,
+        "shares": {
+          "Water": 0.31,
+          "Vegetation": 98.79,
+          "Built-up": 0.0,
+          "Bare land": 0.31,
+          "Snow / Cloud": 0.0,
+          "Shadow / Other": 0.59
+        },
+        "dominance": "Vegetation",
+        "water_contact": 0.816,
+        "score": 92.1,
+        "scores": {
+          "Opportunity": 98.5,
+          "Spatial relevance": 76.7,
+          "Evidence clarity": 99.4
+        },
+        "usable_share_pct": 98.79,
+        "reasons": [
+          "Vegetation: 98.8% of this image cell",
+          "Water-edge proximity indicator: 81.6% of cell pixels",
+          "Evidence clarity indicator: 99.4/100 (proxy only)"
+        ],
+        "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+      },
+      {
+        "id": "R5C8",
+        "row": 4,
+        "col": 7,
+        "bbox": [
+          472,
+          231,
+          540,
+          288
+        ],
+        "center_px": [
+          506.0,
+          259.5
+        ],
+        "pixel_count": 3876,
+        "shares": {
+          "Water": 0.77,
+          "Vegetation": 87.62,
+          "Built-up": 4.9,
+          "Bare land": 3.17,
+          "Snow / Cloud": 0.0,
+          "Shadow / Other": 3.53
+        },
+        "dominance": "Vegetation",
+        "water_contact": 0.952,
+        "score": 88.7,
+        "scores": {
+          "Opportunity": 86.9,
+          "Spatial relevance": 89.0,
+          "Evidence clarity": 94.3
+        },
+        "usable_share_pct": 87.62,
+        "reasons": [
+          "Vegetation: 87.6% of this image cell",
+          "Water-edge proximity indicator: 95.2% of cell pixels",
+          "Evidence clarity indicator: 94.3/100 (proxy only)"
+        ],
+        "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+      },
+      {
+        "id": "R4C8",
+        "row": 3,
+        "col": 7,
+        "bbox": [
+          472,
+          173,
+          540,
+          231
+        ],
+        "center_px": [
+          506.0,
+          202.0
+        ],
+        "pixel_count": 3944,
+        "shares": {
+          "Water": 0.46,
+          "Vegetation": 93.51,
+          "Built-up": 5.3,
+          "Bare land": 0.38,
+          "Snow / Cloud": 0.0,
+          "Shadow / Other": 0.35
+        },
+        "dominance": "Vegetation",
+        "water_contact": 0.5943,
+        "score": 82.8,
+        "scores": {
+          "Opportunity": 93.1,
+          "Spatial relevance": 56.8,
+          "Evidence clarity": 97.3
+        },
+        "usable_share_pct": 93.51,
+        "reasons": [
+          "Vegetation: 93.5% of this image cell",
+          "Water-edge proximity indicator: 59.4% of cell pixels",
+          "Evidence clarity indicator: 97.3/100 (proxy only)"
+        ],
+        "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+      },
+      {
+        "id": "R7C7",
+        "row": 6,
+        "col": 6,
+        "bbox": [
+          405,
+          346,
+          472,
+          404
+        ],
+        "center_px": [
+          438.5,
+          375.0
+        ],
+        "pixel_count": 3886,
+        "shares": {
+          "Water": 2.88,
+          "Vegetation": 85.15,
+          "Built-up": 1.47,
+          "Bare land": 0.26,
+          "Snow / Cloud": 0.0,
+          "Shadow / Other": 10.24
+        },
+        "dominance": "Vegetation",
+        "water_contact": 0.6696,
+        "score": 78.1,
+        "scores": {
+          "Opportunity": 82.7,
+          "Spatial relevance": 64.1,
+          "Evidence clarity": 89.2
+        },
+        "usable_share_pct": 85.15,
+        "reasons": [
+          "Vegetation: 85.2% of this image cell",
+          "Water-edge proximity indicator: 67.0% of cell pixels",
+          "Evidence clarity indicator: 89.2/100 (proxy only)"
+        ],
+        "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+      },
+      {
+        "id": "R6C8",
+        "row": 5,
+        "col": 7,
+        "bbox": [
+          472,
+          288,
+          540,
+          346
+        ],
+        "center_px": [
+          506.0,
+          317.0
+        ],
+        "pixel_count": 3944,
+        "shares": {
+          "Water": 0.0,
+          "Vegetation": 90.97,
+          "Built-up": 2.33,
+          "Bare land": 0.0,
+          "Snow / Cloud": 0.0,
+          "Shadow / Other": 6.69
+        },
+        "dominance": "Vegetation",
+        "water_contact": 0.4835,
+        "score": 77.7,
+        "scores": {
+          "Opportunity": 91.0,
+          "Spatial relevance": 46.1,
+          "Evidence clarity": 92.3
+        },
+        "usable_share_pct": 90.97,
+        "reasons": [
+          "Vegetation: 91.0% of this image cell",
+          "Water-edge proximity indicator: 48.4% of cell pixels",
+          "Evidence clarity indicator: 92.3/100 (proxy only)"
+        ],
+        "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+      }
+    ],
+    "screened_share_pct": 7.83,
+    "unit": "working-image grid cells, not cadastral parcels",
+    "method": "Weighted multi-criteria screening of 8\u00d78 raster-grid cells using RGB class fractions, pixel-space distance transforms and clarity exclusions.",
+    "warnings": [
+      "Candidate cells are not property parcels or verified development sites.",
+      "Rankings are sensitive to provisional RGB classification, scene season, grid size and weights.",
+      "Distance indicators are measured in image pixels, not meters.",
+      "No roads, slope, zoning, ownership, DEM, flood depth or field validation are included."
+    ]
+  },
+  "ranked": [
+    {
+      "id": "R6C7",
+      "row": 5,
+      "col": 6,
+      "bbox": [
+        405,
+        288,
+        472,
+        346
+      ],
+      "center_px": [
+        438.5,
+        317.0
+      ],
+      "pixel_count": 3886,
+      "shares": {
+        "Water": 0.31,
+        "Vegetation": 98.79,
+        "Built-up": 0.0,
+        "Bare land": 0.31,
+        "Snow / Cloud": 0.0,
+        "Shadow / Other": 0.59
+      },
+      "dominance": "Vegetation",
+      "water_contact": 0.816,
+      "score": 92.1,
+      "scores": {
+        "Opportunity": 98.5,
+        "Spatial relevance": 76.7,
+        "Evidence clarity": 99.4
+      },
+      "usable_share_pct": 98.79,
+      "reasons": [
+        "Vegetation: 98.8% of this image cell",
+        "Water-edge proximity indicator: 81.6% of cell pixels",
+        "Evidence clarity indicator: 99.4/100 (proxy only)"
+      ],
+      "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+    },
+    {
+      "id": "R5C8",
+      "row": 4,
+      "col": 7,
+      "bbox": [
+        472,
+        231,
+        540,
+        288
+      ],
+      "center_px": [
+        506.0,
+        259.5
+      ],
+      "pixel_count": 3876,
+      "shares": {
+        "Water": 0.77,
+        "Vegetation": 87.62,
+        "Built-up": 4.9,
+        "Bare land": 3.17,
+        "Snow / Cloud": 0.0,
+        "Shadow / Other": 3.53
+      },
+      "dominance": "Vegetation",
+      "water_contact": 0.952,
+      "score": 88.7,
+      "scores": {
+        "Opportunity": 86.9,
+        "Spatial relevance": 89.0,
+        "Evidence clarity": 94.3
+      },
+      "usable_share_pct": 87.62,
+      "reasons": [
+        "Vegetation: 87.6% of this image cell",
+        "Water-edge proximity indicator: 95.2% of cell pixels",
+        "Evidence clarity indicator: 94.3/100 (proxy only)"
+      ],
+      "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+    },
+    {
+      "id": "R4C8",
+      "row": 3,
+      "col": 7,
+      "bbox": [
+        472,
+        173,
+        540,
+        231
+      ],
+      "center_px": [
+        506.0,
+        202.0
+      ],
+      "pixel_count": 3944,
+      "shares": {
+        "Water": 0.46,
+        "Vegetation": 93.51,
+        "Built-up": 5.3,
+        "Bare land": 0.38,
+        "Snow / Cloud": 0.0,
+        "Shadow / Other": 0.35
+      },
+      "dominance": "Vegetation",
+      "water_contact": 0.5943,
+      "score": 82.8,
+      "scores": {
+        "Opportunity": 93.1,
+        "Spatial relevance": 56.8,
+        "Evidence clarity": 97.3
+      },
+      "usable_share_pct": 93.51,
+      "reasons": [
+        "Vegetation: 93.5% of this image cell",
+        "Water-edge proximity indicator: 59.4% of cell pixels",
+        "Evidence clarity indicator: 97.3/100 (proxy only)"
+      ],
+      "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+    },
+    {
+      "id": "R7C7",
+      "row": 6,
+      "col": 6,
+      "bbox": [
+        405,
+        346,
+        472,
+        404
+      ],
+      "center_px": [
+        438.5,
+        375.0
+      ],
+      "pixel_count": 3886,
+      "shares": {
+        "Water": 2.88,
+        "Vegetation": 85.15,
+        "Built-up": 1.47,
+        "Bare land": 0.26,
+        "Snow / Cloud": 0.0,
+        "Shadow / Other": 10.24
+      },
+      "dominance": "Vegetation",
+      "water_contact": 0.6696,
+      "score": 78.1,
+      "scores": {
+        "Opportunity": 82.7,
+        "Spatial relevance": 64.1,
+        "Evidence clarity": 89.2
+      },
+      "usable_share_pct": 85.15,
+      "reasons": [
+        "Vegetation: 85.2% of this image cell",
+        "Water-edge proximity indicator: 67.0% of cell pixels",
+        "Evidence clarity indicator: 89.2/100 (proxy only)"
+      ],
+      "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+    },
+    {
+      "id": "R6C8",
+      "row": 5,
+      "col": 7,
+      "bbox": [
+        472,
+        288,
+        540,
+        346
+      ],
+      "center_px": [
+        506.0,
+        317.0
+      ],
+      "pixel_count": 3944,
+      "shares": {
+        "Water": 0.0,
+        "Vegetation": 90.97,
+        "Built-up": 2.33,
+        "Bare land": 0.0,
+        "Snow / Cloud": 0.0,
+        "Shadow / Other": 6.69
+      },
+      "dominance": "Vegetation",
+      "water_contact": 0.4835,
+      "score": 77.7,
+      "scores": {
+        "Opportunity": 91.0,
+        "Spatial relevance": 46.1,
+        "Evidence clarity": 92.3
+      },
+      "usable_share_pct": 90.97,
+      "reasons": [
+        "Vegetation: 91.0% of this image cell",
+        "Water-edge proximity indicator: 48.4% of cell pixels",
+        "Evidence clarity indicator: 92.3/100 (proxy only)"
+      ],
+      "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+    },
+    {
+      "id": "R7C6",
+      "row": 6,
+      "col": 5,
+      "bbox": [
+        337,
+        346,
+        405,
+        404
+      ],
+      "center_px": [
+        371.0,
+        375.0
+      ],
+      "pixel_count": 3944,
+      "shares": {
+        "Water": 0.0,
+        "Vegetation": 90.62,
+        "Built-up": 0.0,
+        "Bare land": 0.0,
+        "Snow / Cloud": 0.0,
+        "Shadow / Other": 9.38
+      },
+      "dominance": "Vegetation",
+      "water_contact": 0.3933,
+      "score": 75.0,
+      "scores": {
+        "Opportunity": 90.6,
+        "Spatial relevance": 38.6,
+        "Evidence clarity": 90.6
+      },
+      "usable_share_pct": 90.62,
+      "reasons": [
+        "Vegetation: 90.6% of this image cell",
+        "Water-edge proximity indicator: 39.3% of cell pixels",
+        "Evidence clarity indicator: 90.6/100 (proxy only)"
+      ],
+      "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+    },
+    {
+      "id": "R5C7",
+      "row": 4,
+      "col": 6,
+      "bbox": [
+        405,
+        231,
+        472,
+        288
+      ],
+      "center_px": [
+        438.5,
+        259.5
+      ],
+      "pixel_count": 3819,
+      "shares": {
+        "Water": 0.0,
+        "Vegetation": 94.74,
+        "Built-up": 0.13,
+        "Bare land": 1.31,
+        "Snow / Cloud": 0.0,
+        "Shadow / Other": 3.82
+      },
+      "dominance": "Vegetation",
+      "water_contact": 0.2569,
+      "score": 74.4,
+      "scores": {
+        "Opportunity": 94.7,
+        "Spatial relevance": 26.2,
+        "Evidence clarity": 96.1
+      },
+      "usable_share_pct": 94.74,
+      "reasons": [
+        "Vegetation: 94.7% of this image cell",
+        "Water-edge proximity indicator: 25.7% of cell pixels",
+        "Evidence clarity indicator: 96.1/100 (proxy only)"
+      ],
+      "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+    },
+    {
+      "id": "R2C4",
+      "row": 1,
+      "col": 3,
+      "bbox": [
+        202,
+        57,
+        270,
+        115
+      ],
+      "center_px": [
+        236.0,
+        86.0
+      ],
+      "pixel_count": 3944,
+      "shares": {
+        "Water": 0.0,
+        "Vegetation": 96.3,
+        "Built-up": 0.0,
+        "Bare land": 0.0,
+        "Snow / Cloud": 0.0,
+        "Shadow / Other": 3.7
+      },
+      "dominance": "Vegetation",
+      "water_contact": 0.1897,
+      "score": 73.5,
+      "scores": {
+        "Opportunity": 96.3,
+        "Spatial relevance": 20.4,
+        "Evidence clarity": 96.3
+      },
+      "usable_share_pct": 96.3,
+      "reasons": [
+        "Vegetation: 96.3% of this image cell",
+        "Water-edge proximity indicator: 19.0% of cell pixels",
+        "Evidence clarity indicator: 96.3/100 (proxy only)"
+      ],
+      "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+    },
+    {
+      "id": "R1C3",
+      "row": 0,
+      "col": 2,
+      "bbox": [
+        135,
+        0,
+        202,
+        57
+      ],
+      "center_px": [
+        168.5,
+        28.5
+      ],
+      "pixel_count": 3819,
+      "shares": {
+        "Water": 0.0,
+        "Vegetation": 91.23,
+        "Built-up": 0.0,
+        "Bare land": 0.0,
+        "Snow / Cloud": 8.77,
+        "Shadow / Other": 0.0
+      },
+      "dominance": "Vegetation",
+      "water_contact": 0.1005,
+      "score": 67.6,
+      "scores": {
+        "Opportunity": 91.2,
+        "Spatial relevance": 12.4,
+        "Evidence clarity": 91.2
+      },
+      "usable_share_pct": 91.23,
+      "reasons": [
+        "Vegetation: 91.2% of this image cell",
+        "Water-edge proximity indicator: 10.1% of cell pixels",
+        "Evidence clarity indicator: 91.2/100 (proxy only)"
+      ],
+      "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+    },
+    {
+      "id": "R3C5",
+      "row": 2,
+      "col": 4,
+      "bbox": [
+        270,
+        115,
+        337,
+        173
+      ],
+      "center_px": [
+        303.5,
+        144.0
+      ],
+      "pixel_count": 3886,
+      "shares": {
+        "Water": 0.0,
+        "Vegetation": 91.87,
+        "Built-up": 0.0,
+        "Bare land": 0.0,
+        "Snow / Cloud": 0.0,
+        "Shadow / Other": 8.13
+      },
+      "dominance": "Vegetation",
+      "water_contact": 0.0818,
+      "score": 67.5,
+      "scores": {
+        "Opportunity": 91.9,
+        "Spatial relevance": 10.6,
+        "Evidence clarity": 91.9
+      },
+      "usable_share_pct": 91.87,
+      "reasons": [
+        "Vegetation: 91.9% of this image cell",
+        "Water-edge proximity indicator: 8.2% of cell pixels",
+        "Evidence clarity indicator: 91.9/100 (proxy only)"
+      ],
+      "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+    },
+    {
+      "id": "R5C6",
+      "row": 4,
+      "col": 5,
+      "bbox": [
+        337,
+        231,
+        405,
+        288
+      ],
+      "center_px": [
+        371.0,
+        259.5
+      ],
+      "pixel_count": 3876,
+      "shares": {
+        "Water": 0.0,
+        "Vegetation": 81.14,
+        "Built-up": 0.0,
+        "Bare land": 0.0,
+        "Snow / Cloud": 0.0,
+        "Shadow / Other": 18.86
+      },
+      "dominance": "Vegetation",
+      "water_contact": 0.266,
+      "score": 64.9,
+      "scores": {
+        "Opportunity": 81.1,
+        "Spatial relevance": 27.0,
+        "Evidence clarity": 81.1
+      },
+      "usable_share_pct": 81.14,
+      "reasons": [
+        "Vegetation: 81.1% of this image cell",
+        "Water-edge proximity indicator: 26.6% of cell pixels",
+        "Evidence clarity indicator: 81.1/100 (proxy only)"
+      ],
+      "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+    },
+    {
+      "id": "R7C8",
+      "row": 6,
+      "col": 7,
+      "bbox": [
+        472,
+        346,
+        540,
+        404
+      ],
+      "center_px": [
+        506.0,
+        375.0
+      ],
+      "pixel_count": 3944,
+      "shares": {
+        "Water": 0.0,
+        "Vegetation": 77.23,
+        "Built-up": 2.23,
+        "Bare land": 0.0,
+        "Snow / Cloud": 0.0,
+        "Shadow / Other": 20.54
+      },
+      "dominance": "Vegetation",
+      "water_contact": 0.3398,
+      "score": 64.4,
+      "scores": {
+        "Opportunity": 77.2,
+        "Spatial relevance": 33.7,
+        "Evidence clarity": 78.7
+      },
+      "usable_share_pct": 77.23,
+      "reasons": [
+        "Vegetation: 77.2% of this image cell",
+        "Water-edge proximity indicator: 34.0% of cell pixels",
+        "Evidence clarity indicator: 78.7/100 (proxy only)"
+      ],
+      "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+    },
+    {
+      "id": "R8C6",
+      "row": 7,
+      "col": 5,
+      "bbox": [
+        337,
+        404,
+        405,
+        462
+      ],
+      "center_px": [
+        371.0,
+        433.0
+      ],
+      "pixel_count": 3944,
+      "shares": {
+        "Water": 0.0,
+        "Vegetation": 79.94,
+        "Built-up": 0.0,
+        "Bare land": 0.0,
+        "Snow / Cloud": 0.0,
+        "Shadow / Other": 20.06
+      },
+      "dominance": "Vegetation",
+      "water_contact": 0.1701,
+      "score": 61.5,
+      "scores": {
+        "Opportunity": 79.9,
+        "Spatial relevance": 18.4,
+        "Evidence clarity": 79.9
+      },
+      "usable_share_pct": 79.94,
+      "reasons": [
+        "Vegetation: 79.9% of this image cell",
+        "Water-edge proximity indicator: 17.0% of cell pixels",
+        "Evidence clarity indicator: 79.9/100 (proxy only)"
+      ],
+      "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+    },
+    {
+      "id": "R3C8",
+      "row": 2,
+      "col": 7,
+      "bbox": [
+        472,
+        115,
+        540,
+        173
+      ],
+      "center_px": [
+        506.0,
+        144.0
+      ],
+      "pixel_count": 3944,
+      "shares": {
+        "Water": 0.13,
+        "Vegetation": 64.96,
+        "Built-up": 30.78,
+        "Bare land": 0.28,
+        "Snow / Cloud": 0.0,
+        "Shadow / Other": 3.85
+      },
+      "dominance": "Vegetation",
+      "water_contact": 0.4318,
+      "score": 60.9,
+      "scores": {
+        "Opportunity": 64.9,
+        "Spatial relevance": 42.6,
+        "Evidence clarity": 82.8
+      },
+      "usable_share_pct": 64.96,
+      "reasons": [
+        "Vegetation: 65.0% of this image cell",
+        "Water-edge proximity indicator: 43.2% of cell pixels",
+        "Evidence clarity indicator: 82.8/100 (proxy only)"
+      ],
+      "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+    },
+    {
+      "id": "R2C7",
+      "row": 1,
+      "col": 6,
+      "bbox": [
+        405,
+        57,
+        472,
+        115
+      ],
+      "center_px": [
+        438.5,
+        86.0
+      ],
+      "pixel_count": 3886,
+      "shares": {
+        "Water": 0.0,
+        "Vegetation": 76.87,
+        "Built-up": 10.22,
+        "Bare land": 0.0,
+        "Snow / Cloud": 0.0,
+        "Shadow / Other": 12.92
+      },
+      "dominance": "Vegetation",
+      "water_contact": 0.1639,
+      "score": 60.1,
+      "scores": {
+        "Opportunity": 76.9,
+        "Spatial relevance": 18.0,
+        "Evidence clarity": 83.1
+      },
+      "usable_share_pct": 76.87,
+      "reasons": [
+        "Vegetation: 76.9% of this image cell",
+        "Water-edge proximity indicator: 16.4% of cell pixels",
+        "Evidence clarity indicator: 83.1/100 (proxy only)"
+      ],
+      "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+    },
+    {
+      "id": "R1C2",
+      "row": 0,
+      "col": 1,
+      "bbox": [
+        67,
+        0,
+        135,
+        57
+      ],
+      "center_px": [
+        101.0,
+        28.5
+      ],
+      "pixel_count": 3876,
+      "shares": {
+        "Water": 7.84,
+        "Vegetation": 51.99,
+        "Built-up": 0.0,
+        "Bare land": 0.0,
+        "Snow / Cloud": 9.34,
+        "Shadow / Other": 30.83
+      },
+      "dominance": "Vegetation",
+      "water_contact": 0.6612,
+      "score": 54.5,
+      "scores": {
+        "Opportunity": 47.9,
+        "Spatial relevance": 63.9,
+        "Evidence clarity": 59.8
+      },
+      "usable_share_pct": 51.99,
+      "reasons": [
+        "Vegetation: 52.0% of this image cell",
+        "Water-edge proximity indicator: 66.1% of cell pixels",
+        "Evidence clarity indicator: 59.8/100 (proxy only)"
+      ],
+      "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+    },
+    {
+      "id": "R3C7",
+      "row": 2,
+      "col": 6,
+      "bbox": [
+        405,
+        115,
+        472,
+        173
+      ],
+      "center_px": [
+        438.5,
+        144.0
+      ],
+      "pixel_count": 3886,
+      "shares": {
+        "Water": 0.0,
+        "Vegetation": 60.78,
+        "Built-up": 14.23,
+        "Bare land": 1.39,
+        "Snow / Cloud": 0.0,
+        "Shadow / Other": 23.6
+      },
+      "dominance": "Vegetation",
+      "water_contact": 0.2563,
+      "score": 52.1,
+      "scores": {
+        "Opportunity": 60.8,
+        "Spatial relevance": 26.4,
+        "Evidence clarity": 71.5
+      },
+      "usable_share_pct": 60.78,
+      "reasons": [
+        "Vegetation: 60.8% of this image cell",
+        "Water-edge proximity indicator: 25.6% of cell pixels",
+        "Evidence clarity indicator: 71.5/100 (proxy only)"
+      ],
+      "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+    },
+    {
+      "id": "R6C6",
+      "row": 5,
+      "col": 5,
+      "bbox": [
+        337,
+        288,
+        405,
+        346
+      ],
+      "center_px": [
+        371.0,
+        317.0
+      ],
+      "pixel_count": 3944,
+      "shares": {
+        "Water": 0.0,
+        "Vegetation": 57.61,
+        "Built-up": 0.0,
+        "Bare land": 0.0,
+        "Snow / Cloud": 0.0,
+        "Shadow / Other": 42.39
+      },
+      "dominance": "Vegetation",
+      "water_contact": 0.3715,
+      "score": 51.3,
+      "scores": {
+        "Opportunity": 57.6,
+        "Spatial relevance": 36.7,
+        "Evidence clarity": 57.6
+      },
+      "usable_share_pct": 57.61,
+      "reasons": [
+        "Vegetation: 57.6% of this image cell",
+        "Water-edge proximity indicator: 37.1% of cell pixels",
+        "Evidence clarity indicator: 57.6/100 (proxy only)"
+      ],
+      "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+    },
+    {
+      "id": "R2C3",
+      "row": 1,
+      "col": 2,
+      "bbox": [
+        135,
+        57,
+        202,
+        115
+      ],
+      "center_px": [
+        168.5,
+        86.0
+      ],
+      "pixel_count": 3886,
+      "shares": {
+        "Water": 21.54,
+        "Vegetation": 44.78,
+        "Built-up": 0.0,
+        "Bare land": 0.0,
+        "Snow / Cloud": 0.0,
+        "Shadow / Other": 33.69
+      },
+      "dominance": "Vegetation",
+      "water_contact": 0.7064,
+      "score": 50.5,
+      "scores": {
+        "Opportunity": 35.1,
+        "Spatial relevance": 70.6,
+        "Evidence clarity": 66.3
+      },
+      "usable_share_pct": 44.78,
+      "reasons": [
+        "Vegetation: 44.8% of this image cell",
+        "Water-edge proximity indicator: 70.6% of cell pixels",
+        "Evidence clarity indicator: 66.3/100 (proxy only)"
+      ],
+      "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+    },
+    {
+      "id": "R2C8",
+      "row": 1,
+      "col": 7,
+      "bbox": [
+        472,
+        57,
+        540,
+        115
+      ],
+      "center_px": [
+        506.0,
+        86.0
+      ],
+      "pixel_count": 3944,
+      "shares": {
+        "Water": 0.0,
+        "Vegetation": 50.81,
+        "Built-up": 47.13,
+        "Bare land": 0.0,
+        "Snow / Cloud": 0.0,
+        "Shadow / Other": 2.05
+      },
+      "dominance": "Vegetation",
+      "water_contact": 0.3007,
+      "score": 48.7,
+      "scores": {
+        "Opportunity": 50.8,
+        "Spatial relevance": 30.5,
+        "Evidence clarity": 77.2
+      },
+      "usable_share_pct": 50.81,
+      "reasons": [
+        "Vegetation: 50.8% of this image cell",
+        "Water-edge proximity indicator: 30.1% of cell pixels",
+        "Evidence clarity indicator: 77.2/100 (proxy only)"
+      ],
+      "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+    },
+    {
+      "id": "R3C4",
+      "row": 2,
+      "col": 3,
+      "bbox": [
+        202,
+        115,
+        270,
+        173
+      ],
+      "center_px": [
+        236.0,
+        144.0
+      ],
+      "pixel_count": 3944,
+      "shares": {
+        "Water": 21.83,
+        "Vegetation": 30.27,
+        "Built-up": 0.0,
+        "Bare land": 0.0,
+        "Snow / Cloud": 0.0,
+        "Shadow / Other": 47.9
+      },
+      "dominance": "Shadow / Other",
+      "water_contact": 0.7213,
+      "score": 42.4,
+      "scores": {
+        "Opportunity": 23.7,
+        "Spatial relevance": 71.7,
+        "Evidence clarity": 52.1
+      },
+      "usable_share_pct": 30.27,
+      "reasons": [
+        "Vegetation: 30.3% of this image cell",
+        "Water-edge proximity indicator: 72.1% of cell pixels",
+        "Evidence clarity indicator: 52.1/100 (proxy only)"
+      ],
+      "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+    },
+    {
+      "id": "R4C5",
+      "row": 3,
+      "col": 4,
+      "bbox": [
+        270,
+        173,
+        337,
+        231
+      ],
+      "center_px": [
+        303.5,
+        202.0
+      ],
+      "pixel_count": 3886,
+      "shares": {
+        "Water": 0.0,
+        "Vegetation": 30.91,
+        "Built-up": 0.0,
+        "Bare land": 0.0,
+        "Snow / Cloud": 0.0,
+        "Shadow / Other": 69.09
+      },
+      "dominance": "Shadow / Other",
+      "water_contact": 0.5062,
+      "score": 36.1,
+      "scores": {
+        "Opportunity": 30.9,
+        "Spatial relevance": 48.3,
+        "Evidence clarity": 30.9
+      },
+      "usable_share_pct": 30.91,
+      "reasons": [
+        "Vegetation: 30.9% of this image cell",
+        "Water-edge proximity indicator: 50.6% of cell pixels",
+        "Evidence clarity indicator: 30.9/100 (proxy only)"
+      ],
+      "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+    },
+    {
+      "id": "R8C5",
+      "row": 7,
+      "col": 4,
+      "bbox": [
+        270,
+        404,
+        337,
+        462
+      ],
+      "center_px": [
+        303.5,
+        433.0
+      ],
+      "pixel_count": 3886,
+      "shares": {
+        "Water": 48.25,
+        "Vegetation": 8.08,
+        "Built-up": 0.0,
+        "Bare land": 0.0,
+        "Snow / Cloud": 0.0,
+        "Shadow / Other": 43.67
+      },
+      "dominance": "Water",
+      "water_contact": 0.5175,
+      "score": 28.4,
+      "scores": {
+        "Opportunity": 4.2,
+        "Spatial relevance": 58.7,
+        "Evidence clarity": 56.3
+      },
+      "usable_share_pct": 8.08,
+      "reasons": [
+        "Vegetation: 8.1% of this image cell",
+        "Water-edge proximity indicator: 51.7% of cell pixels",
+        "Evidence clarity indicator: 56.3/100 (proxy only)"
+      ],
+      "next_step": "Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+﻿﻿GeoSAT Vision / GeoAction • FIELD SCREENING ONLY
+Mission,Water-edge protection
+Image,coastal_sample.png
+Method,"Weighted multi-criteria screening of 8×8 raster-grid cells using RGB class fractions, pixel-space distance transforms and clarity exclusions."
+Status,UNVALIDATED; verify on the ground
+
+Rank,Image cell,Score / 100,Center X (px),Center Y (px),Pixels in cell,Eligible class,Eligible class (%),Water-edge contact proxy (%),Opportunity,Spatial relevance,Evidence clarity,Field verification task
+1,R6C7,92.1,438.5,317.0,3886,Vegetation,98.79,81.6,98.5,76.7,99.4,"Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+2,R5C8,88.7,506.0,259.5,3876,Vegetation,87.62,95.2,86.9,89.0,94.3,"Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+3,R4C8,82.8,506.0,202.0,3944,Vegetation,93.51,59.4,93.1,56.8,97.3,"Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+4,R7C7,78.1,438.5,375.0,3886,Vegetation,85.15,67.0,82.7,64.1,89.2,"Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+5,R6C8,77.7,506.0,317.0,3944,Vegetation,90.97,48.4,91.0,46.1,92.3,"Verify the actual shoreline, land ownership, buffer rules, erosion and habitat conditions."
+
+WARNINGS
+Candidate cells are not property parcels or verified development sites.
+"Rankings are sensitive to provisional RGB classification, scene season, grid size and weights."
+"Distance indicators are measured in image pixels, not meters."
+"No roads, slope, zoning, ownership, DEM, flood depth or field validation are included."

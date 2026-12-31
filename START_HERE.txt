@@ -1,0 +1,12 @@
+GeoSAT Vision 3.0 - GeoAction Edition
+=====================================
+Open the cloned GitHub repository in VS Code. Run in PowerShell:
+    py -m venv .venv
+    .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+    .\.venv\Scripts\python.exe -m unittest discover -s tests -v
+    .\.venv\Scripts\python.exe app.py
+Open http://127.0.0.1:5000 and click Use demo image.
+
+Gemini is optional. If you want it, copy .env.example to .env
+and set your personal API key locally. Never commit .env.
+See README.md for details, evidence and limitations.

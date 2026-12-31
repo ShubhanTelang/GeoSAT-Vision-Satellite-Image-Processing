@@ -216,3 +216,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# GeoSAT Vision local and generated files
+.venv/
+*.pyc
+.env.*
+!.env.example
+runtime/*
+!runtime/.gitkeep
+.DS_Store
+Thumbs.db
